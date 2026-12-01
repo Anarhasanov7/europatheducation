@@ -4,7 +4,7 @@
     <loc>https://europatheducation.eu/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/"/>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -12,7 +12,7 @@
     <loc>https://europatheducation.eu/news/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/"/>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -20,7 +20,7 @@
     <loc>https://europatheducation.eu/en/news/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/"/>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -53,6 +53,46 @@
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-01-la-universitat-jaume-i-inicia-una-campana-de-donacion-para-becas-y-pro.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-01-la-universitat-jaume-i-inicia-una-campana-de-donacion-para-becas-y-pro.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-01-la-universitat-jaume-i-inicia-una-campana-de-donacion-para-becas-y-pro.html"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-01-degrado-citta-e-periferie-audizione-orioli-universita-bologna-mercoled.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-01-degrado-citta-e-periferie-audizione-orioli-universita-bologna-mercoled.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-01-degrado-citta-e-periferie-audizione-orioli-universita-bologna-mercoled.html"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-01-la-uex-reduce-la-cuantia-de-la-beca-erasmus-a-416-estudiantes-este-cur.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-01-la-uex-reduce-la-cuantia-de-la-beca-erasmus-a-416-estudiantes-este-cur.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-01-la-uex-reduce-la-cuantia-de-la-beca-erasmus-a-416-estudiantes-este-cur.html"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-01-el-pivot-bam-adebayo-lanza-becas-para-madres-solteras-y-estudiantes-de.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-01-el-pivot-bam-adebayo-lanza-becas-para-madres-solteras-y-estudiantes-de.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-01-el-pivot-bam-adebayo-lanza-becas-para-madres-solteras-y-estudiantes-de.html"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-01-las-becas-de-excelencia-de-caja-rural-de-asturias-llegan-a-200-estudia.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-01-las-becas-de-excelencia-de-caja-rural-de-asturias-llegan-a-200-estudia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-01-las-becas-de-excelencia-de-caja-rural-de-asturias-llegan-a-200-estudia.html"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://europatheducation.eu/news/2026-11-30-la-generalitat-valenciana-escucha-a-sus-universitarios-becas-salud-men.html</loc>
@@ -1533,6 +1573,46 @@
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-01-la-universitat-jaume-i-inicia-una-campana-de-donacion-para-becas-y-pro.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-01-la-universitat-jaume-i-inicia-una-campana-de-donacion-para-becas-y-pro.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-01-la-universitat-jaume-i-inicia-una-campana-de-donacion-para-becas-y-pro.html"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-01-degrado-citta-e-periferie-audizione-orioli-universita-bologna-mercoled.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-01-degrado-citta-e-periferie-audizione-orioli-universita-bologna-mercoled.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-01-degrado-citta-e-periferie-audizione-orioli-universita-bologna-mercoled.html"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-01-la-uex-reduce-la-cuantia-de-la-beca-erasmus-a-416-estudiantes-este-cur.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-01-la-uex-reduce-la-cuantia-de-la-beca-erasmus-a-416-estudiantes-este-cur.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-01-la-uex-reduce-la-cuantia-de-la-beca-erasmus-a-416-estudiantes-este-cur.html"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-01-el-pivot-bam-adebayo-lanza-becas-para-madres-solteras-y-estudiantes-de.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-01-el-pivot-bam-adebayo-lanza-becas-para-madres-solteras-y-estudiantes-de.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-01-el-pivot-bam-adebayo-lanza-becas-para-madres-solteras-y-estudiantes-de.html"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-01-las-becas-de-excelencia-de-caja-rural-de-asturias-llegan-a-200-estudia.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-01-las-becas-de-excelencia-de-caja-rural-de-asturias-llegan-a-200-estudia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-01-las-becas-de-excelencia-de-caja-rural-de-asturias-llegan-a-200-estudia.html"/>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://europatheducation.eu/en/news/2026-11-30-la-generalitat-valenciana-escucha-a-sus-universitarios-becas-salud-men.html</loc>
