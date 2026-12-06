@@ -4,7 +4,7 @@
     <loc>https://europatheducation.eu/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/"/>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -12,7 +12,7 @@
     <loc>https://europatheducation.eu/news/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/"/>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -20,7 +20,7 @@
     <loc>https://europatheducation.eu/en/news/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/"/>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -53,6 +53,46 @@
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-06-les-universites-anglaises-encaissent-le-recul-des-etudiants-etrangers.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-06-les-universites-anglaises-encaissent-le-recul-des-etudiants-etrangers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-06-les-universites-anglaises-encaissent-le-recul-des-etudiants-etrangers.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-06-universites-britanniques-etudiants-etrangers-en-baisse-revenus-en-chut.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-06-universites-britanniques-etudiants-etrangers-en-baisse-revenus-en-chut.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-06-universites-britanniques-etudiants-etrangers-en-baisse-revenus-en-chut.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-06-3-619-estudiantes-reciben-matricula-universitaria-gratuita.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-06-3-619-estudiantes-reciben-matricula-universitaria-gratuita.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-06-3-619-estudiantes-reciben-matricula-universitaria-gratuita.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-06-borse-di-studio-universitarie-la-regione-assicura-la-copertura-al-100.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-06-borse-di-studio-universitarie-la-regione-assicura-la-copertura-al-100.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-06-borse-di-studio-universitarie-la-regione-assicura-la-copertura-al-100.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-06-rotary-club-financiara-becas-de-movilidad-para-estudiantes-de-la-umu.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-06-rotary-club-financiara-becas-de-movilidad-para-estudiantes-de-la-umu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-06-rotary-club-financiara-becas-de-movilidad-para-estudiantes-de-la-umu.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://europatheducation.eu/news/2026-12-05-universites-britanniques-etudiants-etrangers-en-baisse-revenus-en-chut.html</loc>
@@ -1693,6 +1733,46 @@
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-06-les-universites-anglaises-encaissent-le-recul-des-etudiants-etrangers.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-06-les-universites-anglaises-encaissent-le-recul-des-etudiants-etrangers.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-06-les-universites-anglaises-encaissent-le-recul-des-etudiants-etrangers.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-06-universites-britanniques-etudiants-etrangers-en-baisse-revenus-en-chut.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-06-universites-britanniques-etudiants-etrangers-en-baisse-revenus-en-chut.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-06-universites-britanniques-etudiants-etrangers-en-baisse-revenus-en-chut.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-06-3-619-estudiantes-reciben-matricula-universitaria-gratuita.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-06-3-619-estudiantes-reciben-matricula-universitaria-gratuita.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-06-3-619-estudiantes-reciben-matricula-universitaria-gratuita.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-06-borse-di-studio-universitarie-la-regione-assicura-la-copertura-al-100.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-06-borse-di-studio-universitarie-la-regione-assicura-la-copertura-al-100.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-06-borse-di-studio-universitarie-la-regione-assicura-la-copertura-al-100.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-06-rotary-club-financiara-becas-de-movilidad-para-estudiantes-de-la-umu.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-06-rotary-club-financiara-becas-de-movilidad-para-estudiantes-de-la-umu.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-06-rotary-club-financiara-becas-de-movilidad-para-estudiantes-de-la-umu.html"/>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://europatheducation.eu/en/news/2026-12-05-universites-britanniques-etudiants-etrangers-en-baisse-revenus-en-chut.html</loc>
