@@ -4,7 +4,7 @@
     <loc>https://europatheducation.eu/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/"/>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -12,7 +12,7 @@
     <loc>https://europatheducation.eu/news/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/"/>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -20,7 +20,7 @@
     <loc>https://europatheducation.eu/en/news/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/"/>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -53,6 +53,46 @@
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-13-montbeliard-les-etudiants-du-nord-franche-comte-loges-par-le-crous-inv.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-13-montbeliard-les-etudiants-du-nord-franche-comte-loges-par-le-crous-inv.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-13-montbeliard-les-etudiants-du-nord-franche-comte-loges-par-le-crous-inv.html"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-13-universitats-convoca-las-becas-para-los-centros-universitarios-adscrit.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-13-universitats-convoca-las-becas-para-los-centros-universitarios-adscrit.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-13-universitats-convoca-las-becas-para-los-centros-universitarios-adscrit.html"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-13-el-cabildo-de-la-gomera-abre-este-jueves-el-plazo-para-solicitar-las-b.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-13-el-cabildo-de-la-gomera-abre-este-jueves-el-plazo-para-solicitar-las-b.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-13-el-cabildo-de-la-gomera-abre-este-jueves-el-plazo-para-solicitar-las-b.html"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-13-pnrr-all-italiana-milioni-di-euro-spesi-per-costruire-alloggi-per-stud.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-13-pnrr-all-italiana-milioni-di-euro-spesi-per-costruire-alloggi-per-stud.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-13-pnrr-all-italiana-milioni-di-euro-spesi-per-costruire-alloggi-per-stud.html"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-13-precarite-etudiante-a-reims-le-crous-et-mediaterre-distribuent-des-rep.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-13-precarite-etudiante-a-reims-le-crous-et-mediaterre-distribuent-des-rep.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-13-precarite-etudiante-a-reims-le-crous-et-mediaterre-distribuent-des-rep.html"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://europatheducation.eu/news/2026-12-12-la-xunta-extendera-a-los-doctorandos-las-becas-para-masteres-dirigidas.html</loc>
@@ -1973,6 +2013,46 @@
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-13-montbeliard-les-etudiants-du-nord-franche-comte-loges-par-le-crous-inv.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-13-montbeliard-les-etudiants-du-nord-franche-comte-loges-par-le-crous-inv.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-13-montbeliard-les-etudiants-du-nord-franche-comte-loges-par-le-crous-inv.html"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-13-universitats-convoca-las-becas-para-los-centros-universitarios-adscrit.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-13-universitats-convoca-las-becas-para-los-centros-universitarios-adscrit.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-13-universitats-convoca-las-becas-para-los-centros-universitarios-adscrit.html"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-13-el-cabildo-de-la-gomera-abre-este-jueves-el-plazo-para-solicitar-las-b.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-13-el-cabildo-de-la-gomera-abre-este-jueves-el-plazo-para-solicitar-las-b.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-13-el-cabildo-de-la-gomera-abre-este-jueves-el-plazo-para-solicitar-las-b.html"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-13-pnrr-all-italiana-milioni-di-euro-spesi-per-costruire-alloggi-per-stud.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-13-pnrr-all-italiana-milioni-di-euro-spesi-per-costruire-alloggi-per-stud.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-13-pnrr-all-italiana-milioni-di-euro-spesi-per-costruire-alloggi-per-stud.html"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-13-precarite-etudiante-a-reims-le-crous-et-mediaterre-distribuent-des-rep.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-13-precarite-etudiante-a-reims-le-crous-et-mediaterre-distribuent-des-rep.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-13-precarite-etudiante-a-reims-le-crous-et-mediaterre-distribuent-des-rep.html"/>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://europatheducation.eu/en/news/2026-12-12-la-xunta-extendera-a-los-doctorandos-las-becas-para-masteres-dirigidas.html</loc>
