@@ -4,7 +4,7 @@
     <loc>https://europatheducation.eu/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/"/>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -12,7 +12,7 @@
     <loc>https://europatheducation.eu/news/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/"/>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -20,7 +20,7 @@
     <loc>https://europatheducation.eu/en/news/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/"/>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -53,6 +53,46 @@
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-16-why-has-indian-graduate-enrolment-in-the-us-fallen-by-a-third.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-16-why-has-indian-graduate-enrolment-in-the-us-fallen-by-a-third.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-16-why-has-indian-graduate-enrolment-in-the-us-fallen-by-a-third.html"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-16-la-fundacion-atlantic-copper-convoca-un-ano-mas-las-becas-para-estudia.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-16-la-fundacion-atlantic-copper-convoca-un-ano-mas-las-becas-para-estudia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-16-la-fundacion-atlantic-copper-convoca-un-ano-mas-las-becas-para-estudia.html"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-16-haria-abona-las-becas-al-transporte-a-85-estudiantes.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-16-haria-abona-las-becas-al-transporte-a-85-estudiantes.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-16-haria-abona-las-becas-al-transporte-a-85-estudiantes.html"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-16-l-ente-paritetico-edile-valdostano-ha-consegnato-le-borse-di-studio-ag.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-16-l-ente-paritetico-edile-valdostano-ha-consegnato-le-borse-di-studio-ag.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-16-l-ente-paritetico-edile-valdostano-ha-consegnato-le-borse-di-studio-ag.html"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-16-los-estudiantes-de-master-ya-pueden-solicitar-las-becas-de-la-fundacio.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-16-los-estudiantes-de-master-ya-pueden-solicitar-las-becas-de-la-fundacio.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-16-los-estudiantes-de-master-ya-pueden-solicitar-las-becas-de-la-fundacio.html"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://europatheducation.eu/news/2026-12-14-fallece-en-una-avalancha-de-nieve-un-estudiante-de-la-universidade-de.html</loc>
@@ -2053,6 +2093,46 @@
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-16-why-has-indian-graduate-enrolment-in-the-us-fallen-by-a-third.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-16-why-has-indian-graduate-enrolment-in-the-us-fallen-by-a-third.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-16-why-has-indian-graduate-enrolment-in-the-us-fallen-by-a-third.html"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-16-la-fundacion-atlantic-copper-convoca-un-ano-mas-las-becas-para-estudia.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-16-la-fundacion-atlantic-copper-convoca-un-ano-mas-las-becas-para-estudia.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-16-la-fundacion-atlantic-copper-convoca-un-ano-mas-las-becas-para-estudia.html"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-16-haria-abona-las-becas-al-transporte-a-85-estudiantes.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-16-haria-abona-las-becas-al-transporte-a-85-estudiantes.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-16-haria-abona-las-becas-al-transporte-a-85-estudiantes.html"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-16-l-ente-paritetico-edile-valdostano-ha-consegnato-le-borse-di-studio-ag.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-16-l-ente-paritetico-edile-valdostano-ha-consegnato-le-borse-di-studio-ag.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-16-l-ente-paritetico-edile-valdostano-ha-consegnato-le-borse-di-studio-ag.html"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-16-los-estudiantes-de-master-ya-pueden-solicitar-las-becas-de-la-fundacio.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-16-los-estudiantes-de-master-ya-pueden-solicitar-las-becas-de-la-fundacio.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-16-los-estudiantes-de-master-ya-pueden-solicitar-las-becas-de-la-fundacio.html"/>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://europatheducation.eu/en/news/2026-12-14-fallece-en-una-avalancha-de-nieve-un-estudiante-de-la-universidade-de.html</loc>
