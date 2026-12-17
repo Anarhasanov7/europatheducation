@@ -4,7 +4,7 @@
     <loc>https://europatheducation.eu/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/"/>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -12,7 +12,7 @@
     <loc>https://europatheducation.eu/news/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/"/>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -20,7 +20,7 @@
     <loc>https://europatheducation.eu/en/news/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/"/>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -53,6 +53,46 @@
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-17-erasmus-el-negocio-y-el-coste-oculto-de-mover-estudiantes-por-europa.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-17-erasmus-el-negocio-y-el-coste-oculto-de-mover-estudiantes-por-europa.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-17-erasmus-el-negocio-y-el-coste-oculto-de-mover-estudiantes-por-europa.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-17-ayuso-sube-la-apuesta-invierte-34-millones-en-becas-para-los-mejores-u.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-17-ayuso-sube-la-apuesta-invierte-34-millones-en-becas-para-los-mejores-u.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-17-ayuso-sube-la-apuesta-invierte-34-millones-en-becas-para-los-mejores-u.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-17-studiare-in-corea-del-sud-le-tasse-universitarie-aumentano-e-gli-stude.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-17-studiare-in-corea-del-sud-le-tasse-universitarie-aumentano-e-gli-stude.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-17-studiare-in-corea-del-sud-le-tasse-universitarie-aumentano-e-gli-stude.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-17-l-universita-delle-risorse-idriche-offre-20-borse-di-studio-complete-c.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-17-l-universita-delle-risorse-idriche-offre-20-borse-di-studio-complete-c.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-17-l-universita-delle-risorse-idriche-offre-20-borse-di-studio-complete-c.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-17-universita-in-piemonte-oltre-21mila-studenti-avranno-la-borsa-di-studi.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-17-universita-in-piemonte-oltre-21mila-studenti-avranno-la-borsa-di-studi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-17-universita-in-piemonte-oltre-21mila-studenti-avranno-la-borsa-di-studi.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://europatheducation.eu/news/2026-12-16-educacion-refuerza-su-compromiso-con-el-sistema-universitario-valencia.html</loc>
@@ -2133,6 +2173,46 @@
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-17-erasmus-el-negocio-y-el-coste-oculto-de-mover-estudiantes-por-europa.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-17-erasmus-el-negocio-y-el-coste-oculto-de-mover-estudiantes-por-europa.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-17-erasmus-el-negocio-y-el-coste-oculto-de-mover-estudiantes-por-europa.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-17-ayuso-sube-la-apuesta-invierte-34-millones-en-becas-para-los-mejores-u.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-17-ayuso-sube-la-apuesta-invierte-34-millones-en-becas-para-los-mejores-u.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-17-ayuso-sube-la-apuesta-invierte-34-millones-en-becas-para-los-mejores-u.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-17-studiare-in-corea-del-sud-le-tasse-universitarie-aumentano-e-gli-stude.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-17-studiare-in-corea-del-sud-le-tasse-universitarie-aumentano-e-gli-stude.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-17-studiare-in-corea-del-sud-le-tasse-universitarie-aumentano-e-gli-stude.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-17-l-universita-delle-risorse-idriche-offre-20-borse-di-studio-complete-c.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-17-l-universita-delle-risorse-idriche-offre-20-borse-di-studio-complete-c.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-17-l-universita-delle-risorse-idriche-offre-20-borse-di-studio-complete-c.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-17-universita-in-piemonte-oltre-21mila-studenti-avranno-la-borsa-di-studi.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-17-universita-in-piemonte-oltre-21mila-studenti-avranno-la-borsa-di-studi.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-17-universita-in-piemonte-oltre-21mila-studenti-avranno-la-borsa-di-studi.html"/>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://europatheducation.eu/en/news/2026-12-16-educacion-refuerza-su-compromiso-con-el-sistema-universitario-valencia.html</loc>
