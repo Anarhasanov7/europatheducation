@@ -127,6 +127,38 @@ try {
     await ctx.close();
   }
 
+  // ── G10: full device matrix — no h-overflow + correct nav mode at every width ──
+  if (want('G10')) {
+    const matrix = [
+      [320, 568, 'iPhone5'], [360, 800, 'Android'], [375, 667, 'iPhoneSE'],
+      [390, 844, 'iPhone14'], [414, 896, 'iPhonePlus'], [568, 320, 'phone-land'],
+      [768, 1024, 'iPad-port'], [834, 1112, 'iPadAir'], [1024, 768, 'iPad-land'],
+      [1152, 864, 'small-laptop'], [1280, 800, 'laptop'], [1366, 768, 'common-laptop'],
+      [1440, 900, 'desktop'], [1920, 1080, 'fullhd'],
+    ];
+    const fails = [];
+    for (const [w, h, name] of matrix) {
+      const { ctx, page } = await newPage(browser, w, h);
+      const r = await page.evaluate(() => {
+        const de = document.documentElement;
+        const nav = document.querySelector('nav');
+        const ul = nav.querySelector('ul');
+        const burger = document.getElementById('navBurger');
+        const cta = nav.querySelector('.cta');
+        return {
+          sw: de.scrollWidth, cw: de.clientWidth,
+          ul: getComputedStyle(ul).display, bg: getComputedStyle(burger).display,
+          ctaR: Math.round(cta.getBoundingClientRect().right),
+        };
+      });
+      const hScroll = r.sw > r.cw + 1;
+      const navBad = r.ul === 'none' ? r.bg !== 'flex' : r.ctaR > r.cw + 1;
+      if (hScroll || navBad) fails.push(`${name}(${w}): hScroll=${hScroll} navBad=${navBad}`);
+      await ctx.close();
+    }
+    report('G10', fails.length === 0, fails.length ? fails.join(' | ') : `${matrix.length} viewports clean`);
+  }
+
   // ── G8: no JS errors on mobile load (third-party hotlink 403s are excluded —
   //    news thumbnails on external CDNs block embedding, unrelated to the page) ──
   if (want('G8')) {

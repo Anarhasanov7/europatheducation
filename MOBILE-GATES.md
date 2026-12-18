@@ -2,7 +2,7 @@
 
 OWNS: index.html, .unlazy/verify-mobile.mjs, MOBILE-GATES.md
 
-Scope: eliminate horizontal overflow at iPhone widths, restore section navigation via a hamburger menu, stop iOS input auto-zoom (16px fields), and enlarge touch targets — with zero desktop regression.
+Scope: eliminate horizontal overflow at ALL device widths (iPhone 5 320px → 1080p desktop), burger nav for everything under 1280px (phones, tablets, small windows), full nav only where it fits, 16px inputs on touch devices, old-browser CSS/JS fallbacks — with zero regression.
 
 - [x] G1: hamburger button and mobile menu markup exist in index.html
   CHECK: sh -c 'B=$(grep -c "id=\"navBurger\"" index.html); M=$(grep -c "id=\"mobileMenu\"" index.html); L=$(grep -c "mobile-menu-link\|#mobileMenu a" index.html); test "$B" -ge 1 && test "$M" -ge 1 && echo MARKUP-OK'
@@ -42,9 +42,14 @@ Scope: eliminate horizontal overflow at iPhone widths, restore section navigatio
 - [x] G8: no console/page errors on mobile load
   CHECK: node .unlazy/verify-mobile.mjs G8
   EXPECT: PASS G8
-  EVIDENCE: automatic-evidence=v1; definition-sha256=d9837dc2afe9b2f1c91246290a74588746696961c03ec7c1c2832ff8adcfd68a; exit=0; EXPECT=matched; output-sha256=346c78b723310b54477bf966103100c914b7c15f3fdee5606a064e9db3c3e581; output-bytes=40; shell=/bin/sh; cwd=/Users/ricci/europatheducation; path=f6ecbf90e147/21 entries
+  EVIDENCE: automatic-evidence=v1; definition-sha256=d9837dc2afe9b2f1c91246290a74588746696961c03ec7c1c2832ff8adcfd68a; exit=0; EXPECT=matched; output-sha256=5b5e649500843e870f5077c30434f269155912bdf759273e03bd9cba542673f1; output-bytes=43; shell=/bin/sh; cwd=/Users/ricci/europatheducation; path=f6ecbf90e147/21 entries
 
 - [x] G9: consistency agent still green after edits
   CHECK: node .github/scripts/verify-consistency.mjs
   EXPECT: /0 failed/
-  EVIDENCE: automatic-evidence=v1; definition-sha256=4ae186cf965348b364726328e2ca49a63c0a556829430b56e20627e6c33ba52c; exit=0; EXPECT=matched; output-sha256=042aa87c2803856acef1b6444995113e76fc859bc4ec7887097fad3627174203; output-bytes=2400; shell=/bin/sh; cwd=/Users/ricci/europatheducation; path=f6ecbf90e147/21 entries
+  EVIDENCE: automatic-evidence=v1; definition-sha256=4ae186cf965348b364726328e2ca49a63c0a556829430b56e20627e6c33ba52c; exit=0; EXPECT=matched; output-sha256=2e049e665e493fa899c8da8b2b4b2301081ce24160cd6630b476e8dabc1e44e5; output-bytes=2403; shell=/bin/sh; cwd=/Users/ricci/europatheducation; path=f6ecbf90e147/21 entries
+
+- [x] G10: full device matrix — 15 viewports from iPhone 5 (320px) to 1080p desktop; no h-overflow and correct nav mode (burger <=1279px, full nav >=1280px)
+  CHECK: node .unlazy/verify-mobile.mjs G10
+  EXPECT: PASS G10
+  EVIDENCE: automatic-evidence=v1; definition-sha256=239f4c85cbbbdfb4401fb845e622e1935526ea38587e89fab3782effc651c531; exit=0; EXPECT=matched; output-sha256=2e75a5de6a794b05821e65e94e5e9d1efd7095abd7f0971cf1545e248425eaad; output-bytes=42; shell=/bin/sh; cwd=/Users/ricci/europatheducation; path=f6ecbf90e147/21 entries

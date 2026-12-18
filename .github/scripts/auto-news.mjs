@@ -152,7 +152,8 @@ const COUNTRY = {
 function seoTitle(t, ru, country = 'it') {
   t = (t || '').trim();
   const c = COUNTRY[country] || COUNTRY.it;
-  if (!c.test.test(t)) t = (ru ? c.prefixRu : c.prefixEn) + t;
+  const name = ru ? c.ru : c.en;
+  if (!t.startsWith(name)) t = (ru ? c.prefixRu : c.prefixEn) + t;
   return t;
 }
 function seoDesc(d, ru, country = 'it') {
