@@ -4,7 +4,7 @@
     <loc>https://europatheducation.eu/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/"/>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -12,7 +12,7 @@
     <loc>https://europatheducation.eu/news/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/"/>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -20,7 +20,7 @@
     <loc>https://europatheducation.eu/en/news/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/"/>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -53,6 +53,46 @@
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-19-une-cyberattaque-a-l-universite-de-treves-concerne-700-etudiants-luxem.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-19-une-cyberattaque-a-l-universite-de-treves-concerne-700-etudiants-luxem.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-19-une-cyberattaque-a-l-universite-de-treves-concerne-700-etudiants-luxem.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-19-la-ual-oferta-1-900-plazas-erasmus-para-estudiar-en-universidades-de-t.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-19-la-ual-oferta-1-900-plazas-erasmus-para-estudiar-en-universidades-de-t.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-19-la-ual-oferta-1-900-plazas-erasmus-para-estudiar-en-universidades-de-t.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-19-la-fundacion-jamena-proyecta-una-residencia-de-estudiantes-en-la-costa.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-19-la-fundacion-jamena-proyecta-una-residencia-de-estudiantes-en-la-costa.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-19-la-fundacion-jamena-proyecta-una-residencia-de-estudiantes-en-la-costa.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-19-bando-erasmus-sviluppo-delle-capacita-nel-campo-dell-istruzione-e-dell.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-19-bando-erasmus-sviluppo-delle-capacita-nel-campo-dell-istruzione-e-dell.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-19-bando-erasmus-sviluppo-delle-capacita-nel-campo-dell-istruzione-e-dell.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-19-in-pagamento-contributo-fitto-casa-2025-2026-e-prima-rata-della-borsa.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-19-in-pagamento-contributo-fitto-casa-2025-2026-e-prima-rata-della-borsa.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-19-in-pagamento-contributo-fitto-casa-2025-2026-e-prima-rata-della-borsa.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://europatheducation.eu/news/2026-12-18-observatorio-de-universidades-de-venezuela-preve-inestabilidad-para-la.html</loc>
@@ -2213,6 +2253,46 @@
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-19-une-cyberattaque-a-l-universite-de-treves-concerne-700-etudiants-luxem.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-19-une-cyberattaque-a-l-universite-de-treves-concerne-700-etudiants-luxem.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-19-une-cyberattaque-a-l-universite-de-treves-concerne-700-etudiants-luxem.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-19-la-ual-oferta-1-900-plazas-erasmus-para-estudiar-en-universidades-de-t.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-19-la-ual-oferta-1-900-plazas-erasmus-para-estudiar-en-universidades-de-t.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-19-la-ual-oferta-1-900-plazas-erasmus-para-estudiar-en-universidades-de-t.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-19-la-fundacion-jamena-proyecta-una-residencia-de-estudiantes-en-la-costa.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-19-la-fundacion-jamena-proyecta-una-residencia-de-estudiantes-en-la-costa.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-19-la-fundacion-jamena-proyecta-una-residencia-de-estudiantes-en-la-costa.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-19-bando-erasmus-sviluppo-delle-capacita-nel-campo-dell-istruzione-e-dell.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-19-bando-erasmus-sviluppo-delle-capacita-nel-campo-dell-istruzione-e-dell.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-19-bando-erasmus-sviluppo-delle-capacita-nel-campo-dell-istruzione-e-dell.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-19-in-pagamento-contributo-fitto-casa-2025-2026-e-prima-rata-della-borsa.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-19-in-pagamento-contributo-fitto-casa-2025-2026-e-prima-rata-della-borsa.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-19-in-pagamento-contributo-fitto-casa-2025-2026-e-prima-rata-della-borsa.html"/>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://europatheducation.eu/en/news/2026-12-18-observatorio-de-universidades-de-venezuela-preve-inestabilidad-para-la.html</loc>
