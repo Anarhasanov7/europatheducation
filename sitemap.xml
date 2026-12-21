@@ -4,7 +4,7 @@
     <loc>https://europatheducation.eu/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/"/>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -12,7 +12,7 @@
     <loc>https://europatheducation.eu/news/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/"/>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -20,7 +20,7 @@
     <loc>https://europatheducation.eu/en/news/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/"/>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -53,6 +53,46 @@
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-21-la-diputacion-de-castellon-concede-161-becas-para-que-las-personas-may.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-21-la-diputacion-de-castellon-concede-161-becas-para-que-las-personas-may.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-21-la-diputacion-de-castellon-concede-161-becas-para-que-las-personas-may.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-21-abierta-la-convocatoria-de-las-becas-uabrefugi-2027-2028-hasta-el-31-d.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-21-abierta-la-convocatoria-de-las-becas-uabrefugi-2027-2028-hasta-el-31-d.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-21-abierta-la-convocatoria-de-las-becas-uabrefugi-2027-2028-hasta-el-31-d.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-21-diritto-allo-studio-universitario-aiseo-eroga-oltre-6-4-milioni-di-eur.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-21-diritto-allo-studio-universitario-aiseo-eroga-oltre-6-4-milioni-di-eur.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-21-diritto-allo-studio-universitario-aiseo-eroga-oltre-6-4-milioni-di-eur.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-21-hub-orientamento-e-placement-la-casa-degli-studenti-tra-universita-e-l.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-21-hub-orientamento-e-placement-la-casa-degli-studenti-tra-universita-e-l.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-21-hub-orientamento-e-placement-la-casa-degli-studenti-tra-universita-e-l.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-21-por-que-cada-vez-mas-estudiantes-eligen-la-universidad-de-almeria-como.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-21-por-que-cada-vez-mas-estudiantes-eligen-la-universidad-de-almeria-como.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-21-por-que-cada-vez-mas-estudiantes-eligen-la-universidad-de-almeria-como.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://europatheducation.eu/news/2026-12-20-la-universidad-de-vigo-rinde-homenaje-al-estudiante-de-erasmus-falleci.html</loc>
@@ -2293,6 +2333,46 @@
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-21-la-diputacion-de-castellon-concede-161-becas-para-que-las-personas-may.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-21-la-diputacion-de-castellon-concede-161-becas-para-que-las-personas-may.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-21-la-diputacion-de-castellon-concede-161-becas-para-que-las-personas-may.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-21-abierta-la-convocatoria-de-las-becas-uabrefugi-2027-2028-hasta-el-31-d.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-21-abierta-la-convocatoria-de-las-becas-uabrefugi-2027-2028-hasta-el-31-d.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-21-abierta-la-convocatoria-de-las-becas-uabrefugi-2027-2028-hasta-el-31-d.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-21-diritto-allo-studio-universitario-aiseo-eroga-oltre-6-4-milioni-di-eur.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-21-diritto-allo-studio-universitario-aiseo-eroga-oltre-6-4-milioni-di-eur.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-21-diritto-allo-studio-universitario-aiseo-eroga-oltre-6-4-milioni-di-eur.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-21-hub-orientamento-e-placement-la-casa-degli-studenti-tra-universita-e-l.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-21-hub-orientamento-e-placement-la-casa-degli-studenti-tra-universita-e-l.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-21-hub-orientamento-e-placement-la-casa-degli-studenti-tra-universita-e-l.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-21-por-que-cada-vez-mas-estudiantes-eligen-la-universidad-de-almeria-como.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-21-por-que-cada-vez-mas-estudiantes-eligen-la-universidad-de-almeria-como.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-21-por-que-cada-vez-mas-estudiantes-eligen-la-universidad-de-almeria-como.html"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://europatheducation.eu/en/news/2026-12-20-la-universidad-de-vigo-rinde-homenaje-al-estudiante-de-erasmus-falleci.html</loc>
