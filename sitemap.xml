@@ -4,7 +4,7 @@
     <loc>https://europatheducation.eu/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/"/>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -12,7 +12,7 @@
     <loc>https://europatheducation.eu/news/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/"/>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -20,7 +20,7 @@
     <loc>https://europatheducation.eu/en/news/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/"/>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -53,6 +53,46 @@
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-22-l-universite-prince-sattam-attire-des-etudiants-du-monde-entier-et-pro.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-22-l-universite-prince-sattam-attire-des-etudiants-du-monde-entier-et-pro.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-22-l-universite-prince-sattam-attire-des-etudiants-du-monde-entier-et-pro.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-22-comores-l-universite-publique-paralysee-par-une-greve-des-etudiants-et.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-22-comores-l-universite-publique-paralysee-par-une-greve-des-etudiants-et.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-22-comores-l-universite-publique-paralysee-par-une-greve-des-etudiants-et.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-22-bourse-etudiante-crous-2026-2027-de-145-40-a-633-50-euros-par-mois-sel.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-22-bourse-etudiante-crous-2026-2027-de-145-40-a-633-50-euros-par-mois-sel.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-22-bourse-etudiante-crous-2026-2027-de-145-40-a-633-50-euros-par-mois-sel.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-22-manueco-avanza-el-inicio-del-012-retorno-y-la-recuperacion-de-becas-de.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-22-manueco-avanza-el-inicio-del-012-retorno-y-la-recuperacion-de-becas-de.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-22-manueco-avanza-el-inicio-del-012-retorno-y-la-recuperacion-de-becas-de.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-22-unict-borse-di-studio-da-7-500-euro-per-tirocini-all-estero-il-bando-d.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-22-unict-borse-di-studio-da-7-500-euro-per-tirocini-all-estero-il-bando-d.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-22-unict-borse-di-studio-da-7-500-euro-per-tirocini-all-estero-il-bando-d.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://europatheducation.eu/news/2026-12-21-la-diputacion-de-castellon-concede-161-becas-para-que-las-personas-may.html</loc>
@@ -2333,6 +2373,46 @@
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-22-l-universite-prince-sattam-attire-des-etudiants-du-monde-entier-et-pro.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-22-l-universite-prince-sattam-attire-des-etudiants-du-monde-entier-et-pro.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-22-l-universite-prince-sattam-attire-des-etudiants-du-monde-entier-et-pro.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-22-comores-l-universite-publique-paralysee-par-une-greve-des-etudiants-et.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-22-comores-l-universite-publique-paralysee-par-une-greve-des-etudiants-et.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-22-comores-l-universite-publique-paralysee-par-une-greve-des-etudiants-et.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-22-bourse-etudiante-crous-2026-2027-de-145-40-a-633-50-euros-par-mois-sel.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-22-bourse-etudiante-crous-2026-2027-de-145-40-a-633-50-euros-par-mois-sel.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-22-bourse-etudiante-crous-2026-2027-de-145-40-a-633-50-euros-par-mois-sel.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-22-manueco-avanza-el-inicio-del-012-retorno-y-la-recuperacion-de-becas-de.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-22-manueco-avanza-el-inicio-del-012-retorno-y-la-recuperacion-de-becas-de.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-22-manueco-avanza-el-inicio-del-012-retorno-y-la-recuperacion-de-becas-de.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-22-unict-borse-di-studio-da-7-500-euro-per-tirocini-all-estero-il-bando-d.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-22-unict-borse-di-studio-da-7-500-euro-per-tirocini-all-estero-il-bando-d.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-22-unict-borse-di-studio-da-7-500-euro-per-tirocini-all-estero-il-bando-d.html"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://europatheducation.eu/en/news/2026-12-21-la-diputacion-de-castellon-concede-161-becas-para-que-las-personas-may.html</loc>
