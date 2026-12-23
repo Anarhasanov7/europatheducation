@@ -4,7 +4,7 @@
     <loc>https://europatheducation.eu/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/"/>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -12,7 +12,7 @@
     <loc>https://europatheducation.eu/news/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/"/>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -20,7 +20,7 @@
     <loc>https://europatheducation.eu/en/news/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/"/>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -53,6 +53,46 @@
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-23-sardegna-tasse-universitarie-coperte-al-100-per-gli-ammessi-al-patto-6.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-23-sardegna-tasse-universitarie-coperte-al-100-per-gli-ammessi-al-patto-6.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-23-sardegna-tasse-universitarie-coperte-al-100-per-gli-ammessi-al-patto-6.html"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-23-master-in-svizzera-2027-28-tasse-scadenze-e-universita.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-23-master-in-svizzera-2027-28-tasse-scadenze-e-universita.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-23-master-in-svizzera-2027-28-tasse-scadenze-e-universita.html"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-23-el-gobierno-niega-las-becas-a-100-000-estudiantes-andaluces-y-si-las-c.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-23-el-gobierno-niega-las-becas-a-100-000-estudiantes-andaluces-y-si-las-c.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-23-el-gobierno-niega-las-becas-a-100-000-estudiantes-andaluces-y-si-las-c.html"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-23-2027-01-13-becas-de-la-generalitat-valenciana-para-cursar-estudios-de.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-23-2027-01-13-becas-de-la-generalitat-valenciana-para-cursar-estudios-de.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-23-2027-01-13-becas-de-la-generalitat-valenciana-para-cursar-estudios-de.html"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-23-la-upct-multiplica-sus-becas-y-ayudas-para-estudiantes-e-inicia-la-tra.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-23-la-upct-multiplica-sus-becas-y-ayudas-para-estudiantes-e-inicia-la-tra.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-23-la-upct-multiplica-sus-becas-y-ayudas-para-estudiantes-e-inicia-la-tra.html"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://europatheducation.eu/news/2026-12-22-l-universite-prince-sattam-attire-des-etudiants-du-monde-entier-et-pro.html</loc>
@@ -2373,6 +2413,46 @@
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-23-sardegna-tasse-universitarie-coperte-al-100-per-gli-ammessi-al-patto-6.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-23-sardegna-tasse-universitarie-coperte-al-100-per-gli-ammessi-al-patto-6.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-23-sardegna-tasse-universitarie-coperte-al-100-per-gli-ammessi-al-patto-6.html"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-23-master-in-svizzera-2027-28-tasse-scadenze-e-universita.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-23-master-in-svizzera-2027-28-tasse-scadenze-e-universita.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-23-master-in-svizzera-2027-28-tasse-scadenze-e-universita.html"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-23-el-gobierno-niega-las-becas-a-100-000-estudiantes-andaluces-y-si-las-c.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-23-el-gobierno-niega-las-becas-a-100-000-estudiantes-andaluces-y-si-las-c.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-23-el-gobierno-niega-las-becas-a-100-000-estudiantes-andaluces-y-si-las-c.html"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-23-2027-01-13-becas-de-la-generalitat-valenciana-para-cursar-estudios-de.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-23-2027-01-13-becas-de-la-generalitat-valenciana-para-cursar-estudios-de.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-23-2027-01-13-becas-de-la-generalitat-valenciana-para-cursar-estudios-de.html"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-23-la-upct-multiplica-sus-becas-y-ayudas-para-estudiantes-e-inicia-la-tra.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-23-la-upct-multiplica-sus-becas-y-ayudas-para-estudiantes-e-inicia-la-tra.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-23-la-upct-multiplica-sus-becas-y-ayudas-para-estudiantes-e-inicia-la-tra.html"/>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://europatheducation.eu/en/news/2026-12-22-l-universite-prince-sattam-attire-des-etudiants-du-monde-entier-et-pro.html</loc>
