@@ -4,7 +4,7 @@
     <loc>https://europatheducation.eu/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -12,7 +12,7 @@
     <loc>https://europatheducation.eu/news/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -20,7 +20,7 @@
     <loc>https://europatheducation.eu/en/news/</loc>
     <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/"/>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
@@ -53,6 +53,46 @@
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-31-extremadura-plantea-subir-hasta-un-70-las-becas-para-los-alumnos-de-fp.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-31-extremadura-plantea-subir-hasta-un-70-las-becas-para-los-alumnos-de-fp.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-31-extremadura-plantea-subir-hasta-un-70-las-becas-para-los-alumnos-de-fp.html"/>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-31-bando-diritto-allo-studio-2026-2027-aperto-per-il-solo-premio-di-laure.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-31-bando-diritto-allo-studio-2026-2027-aperto-per-il-solo-premio-di-laure.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-31-bando-diritto-allo-studio-2026-2027-aperto-per-il-solo-premio-di-laure.html"/>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-31-mas-de-450-estudiantes-de-la-universidad-de-lleida-han-solicitado-este.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-31-mas-de-450-estudiantes-de-la-universidad-de-lleida-han-solicitado-este.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-31-mas-de-450-estudiantes-de-la-universidad-de-lleida-han-solicitado-este.html"/>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-31-fundacion-once-otorga-en-castilla-la-mancha-ocho-becas-a-estudiantes-c.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-31-fundacion-once-otorga-en-castilla-la-mancha-ocho-becas-a-estudiantes-c.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-31-fundacion-once-otorga-en-castilla-la-mancha-ocho-becas-a-estudiantes-c.html"/>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/news/2026-12-31-doce-estudiantes-con-discapacidad-de-la-comunidad-valenciana-reciben-b.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-31-doce-estudiantes-con-discapacidad-de-la-comunidad-valenciana-reciben-b.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-31-doce-estudiantes-con-discapacidad-de-la-comunidad-valenciana-reciben-b.html"/>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://europatheducation.eu/news/2026-12-30-caixabank-eleva-a-275-000-euros-sus-becas-de-musica-y-alcanza-a-622-es.html</loc>
@@ -2693,6 +2733,46 @@
     <lastmod>2026-10-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-31-extremadura-plantea-subir-hasta-un-70-las-becas-para-los-alumnos-de-fp.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-31-extremadura-plantea-subir-hasta-un-70-las-becas-para-los-alumnos-de-fp.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-31-extremadura-plantea-subir-hasta-un-70-las-becas-para-los-alumnos-de-fp.html"/>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-31-bando-diritto-allo-studio-2026-2027-aperto-per-il-solo-premio-di-laure.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-31-bando-diritto-allo-studio-2026-2027-aperto-per-il-solo-premio-di-laure.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-31-bando-diritto-allo-studio-2026-2027-aperto-per-il-solo-premio-di-laure.html"/>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-31-mas-de-450-estudiantes-de-la-universidad-de-lleida-han-solicitado-este.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-31-mas-de-450-estudiantes-de-la-universidad-de-lleida-han-solicitado-este.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-31-mas-de-450-estudiantes-de-la-universidad-de-lleida-han-solicitado-este.html"/>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-31-fundacion-once-otorga-en-castilla-la-mancha-ocho-becas-a-estudiantes-c.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-31-fundacion-once-otorga-en-castilla-la-mancha-ocho-becas-a-estudiantes-c.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-31-fundacion-once-otorga-en-castilla-la-mancha-ocho-becas-a-estudiantes-c.html"/>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://europatheducation.eu/en/news/2026-12-31-doce-estudiantes-con-discapacidad-de-la-comunidad-valenciana-reciben-b.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://europatheducation.eu/news/2026-12-31-doce-estudiantes-con-discapacidad-de-la-comunidad-valenciana-reciben-b.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://europatheducation.eu/en/news/2026-12-31-doce-estudiantes-con-discapacidad-de-la-comunidad-valenciana-reciben-b.html"/>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://europatheducation.eu/en/news/2026-12-30-caixabank-eleva-a-275-000-euros-sus-becas-de-musica-y-alcanza-a-622-es.html</loc>
