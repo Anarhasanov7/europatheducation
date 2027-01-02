@@ -24,15 +24,15 @@ const sitemap = read('sitemap.xml') || '';
 
 console.log('=== Packages & pricing ===');
 ok(index.includes('€2 000'), 'index shows €2 000 (Concierge)');
-ok(index.includes('€3 000') && index.includes('€2 400'), 'index shows €3 000 → €2 400 (Full)');
+ok(index.includes('€3 000') && index.includes('€2 600'), 'index shows €3 000 → €2 600 (Full)');
 ok(index.includes('€900 / €800 / €300'), 'Concierge instalments 900/800/300');
-ok(index.includes('€1 000 / €900 / €500'), 'Full instalments 1000/900/500');
+ok(index.includes('€1 200 / €900 / €500'), 'Full instalments 1200/900/500');
 ok((index.match(/class="yes"/g) || []).length === 9, `comparison table has 9 Yes cells (got ${(index.match(/class="yes"/g) || []).length})`);
 ok((index.match(/class="no"/g) || []).length === 5, `comparison table has 5 No cells (got ${(index.match(/class="no"/g) || []).length})`);
 ok((index.match(/class="extra"/g) || []).length === 2, 'in-person accompaniment = extra charge in both');
-ok(terms.includes('€2,000') && terms.includes('€2,400'), 'terms.html prices match');
+ok(terms.includes('€2,000') && terms.includes('€2,600'), 'terms.html prices match');
 ok(terms.includes('€900') && terms.includes('€800') && terms.includes('€300'), 'terms P1 instalments');
-ok(terms.includes('€1,000') && terms.includes('€500'), 'terms P2 instalments');
+ok(terms.includes('€1,200') && terms.includes('€500'), 'terms P2 instalments');
 
 console.log('=== Structured data ===');
 const ldBlocks = [...index.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m => m[1]);
@@ -44,9 +44,9 @@ ok(!!faqLd, 'FAQPage JSON-LD present');
 ok(faqLd && faqLd.mainEntity.length >= 10, `FAQ has ≥10 questions (got ${faqLd?.mainEntity?.length})`);
 ok(faqLd && faqLd.mainEntity.every(q => !offer.faq_must_not_contain.some(bad => (q.name + q.acceptedAnswer.text).includes(bad))), 'no forbidden strings in FAQ');
 const priceQ = faqLd?.mainEntity.find(q => /пакет|стоит/.test(q.name));
-ok(priceQ && priceQ.acceptedAnswer.text.includes('2 000') && priceQ.acceptedAnswer.text.includes('2 400'), 'FAQ pricing answer cites both packages');
+ok(priceQ && priceQ.acceptedAnswer.text.includes('2 000') && priceQ.acceptedAnswer.text.includes('2 600'), 'FAQ pricing answer cites both packages');
 const offers = orgLd?.hasOfferCatalog?.itemListElement || [];
-ok(offers.length === 2 && +offers[0].price === P1.price && +offers[1].price === P2.price, 'hasOfferCatalog prices 2000/2400');
+ok(offers.length === 2 && +offers[0].price === P1.price && +offers[1].price === P2.price, 'hasOfferCatalog prices 2000/2600');
 
 console.log('=== News engine ===');
 ok(index.includes('<!-- AUTO-NEWS:START -->') && index.includes('<!-- AUTO-NEWS:END -->'), 'AUTO-NEWS markers present');

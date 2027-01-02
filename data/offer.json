@@ -23,10 +23,10 @@
       "id": "p2",
       "name_ru": "Полный пакет",
       "name_en": "Full Package",
-      "price": 2400,
+      "price": 2600,
       "regular_price": 3000,
       "discount_note": "early-stage discount",
-      "instalments": [1000, 900, 500],
+      "instalments": [1200, 900, 500],
       "support_months": 12,
       "features": {
         "program_selection": true,
