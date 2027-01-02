@@ -2297,7 +2297,7 @@
     <button class="lv-btn lv-play" id="lvPlay" aria-label="Slideshow">⏵</button>
     <button class="lv-btn lv-close" id="lvClose" aria-label="Close">×</button>
     <button class="lv-btn lv-prev" id="lvPrev" aria-label="Previous">‹</button>
-    <img class="lv-img" id="lvImg" alt="Admission letter" draggable="false">
+    <img class="lv-img" id="lvImg" alt="Admission letter" draggable="false" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
     <button class="lv-btn lv-next" id="lvNext" aria-label="Next">›</button>
     <div class="lv-progress"><div class="lv-bar" id="lvBar"></div></div>
   </div>
@@ -2784,7 +2784,6 @@
     const status = document.getElementById('cf-status');
 
     status.className = 'form-status';
-    status.style.display = 'none';
 
     if (!name || !email || !phone || !message) {
       status.className = 'form-status error';
